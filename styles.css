@@ -1,0 +1,274 @@
+
+/* IPL 2026 Ticket Booking Website */
+
+/* 1. Theme Variables */
+:root {
+    --primary: #101f3c;
+    --accent: #f5b82e;
+    --background: #f4f6fa;
+    --text: #222222;
+    --white: #ffffff;
+}
+
+/* 2. General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+    padding-top: 85px;
+}
+
+h2 {
+    color: var(--primary);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+/* 3. Navigation Bar */
+header {
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 18px 30px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    color: var(--accent);
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+/* 4. Hero Section */
+#home {
+    background: linear-gradient(135deg, #101f3c, #24558a);
+    color: var(--white);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+#home h2 {
+    color: var(--accent);
+    font-size: 36px;
+}
+
+#home p {
+    font-size: 18px;
+    margin: 15px 0 25px;
+}
+
+/* 5. Buttons */
+button {
+    background-color: var(--accent);
+    color: var(--primary);
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* 6. General Sections */
+section {
+    padding: 50px 30px;
+    margin: 25px auto;
+    max-width: 1200px;
+}
+
+#about, #booking, #mybookings, #guidelines {
+    background-color: var(--white);
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+/* 7. About Section */
+#about ul {
+    margin: 10px 0 20px 30px;
+}
+
+#about li {
+    padding: 5px;
+}
+
+/* 8. Match Schedule Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: var(--white);
+}
+
+th {
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 14px;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #dddddd;
+}
+
+tr:nth-child(even) {
+    background-color: #f0f3f8;
+}
+
+tr:hover {
+    background-color: #fff3d1;
+}
+
+td a {
+    background-color: var(--accent);
+    color: var(--primary);
+    padding: 7px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* 9. Team Filter */
+#teamFilter {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #cccccc;
+}
+
+/* 10. Booking Form */
+form {
+    background-color: #f8f9fc;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 550px;
+    margin: 20px 0;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+/* 11. Booking Summary */
+#booking > div {
+    background-color: #fff4d5;
+    border-left: 5px solid var(--accent);
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 550px;
+}
+
+/* 12. Guidelines Cards */
+#guidelines div {
+    background-color: #f4f6fa;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border-left: 5px solid var(--accent);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+/* 13. Footer */
+footer {
+    background-color: var(--primary);
+    color: var(--white);
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* 14. Responsive Design */
+@media (max-width: 768px) {
+    body {
+        padding-top: 125px;
+    }
+
+    header {
+        flex-direction: column;
+        padding: 12px;
+    }
+
+    nav {
+        margin-top: 10px;
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    #home {
+        padding: 65px 15px;
+    }
+
+    #home h2 {
+        font-size: 26px;
+    }
+
+    section {
+        padding: 30px 15px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}

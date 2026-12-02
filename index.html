@@ -1,0 +1,309 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IPL 2026 Ticket Booking</title>
+
+    <!-- External CSS File -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <h1>IPL 2026</h1>
+
+        <nav>
+            <a href="#matches">Matches</a>
+            <a href="booking.html">Book Ticket</a>
+            <a href="#mybookings">My Bookings</a>
+            <a href="#guidelines">Guidelines</a>
+        </nav>
+    </header>
+
+
+    <!-- Hero Banner Section -->
+    <section id="home">
+
+        <h2>Experience The Stadium Energy Live!</h2>
+
+        <p>
+            Watch your favourite IPL teams compete live.
+            Book your tickets and enjoy the excitement of cricket.
+        </p>
+
+        <a href="#matches">
+            <button type="button">View Schedule</button>
+        </a>
+
+        <a href="booking.html">
+            <button type="button">Book Ticket</button>
+        </a>
+
+    </section>
+
+
+    <!-- About IPL Section -->
+    <section id="about">
+
+        <h2>About IPL 2026</h2>
+
+        <p>
+            The Indian Premier League (IPL) is one of the
+            most exciting cricket tournaments in the world.
+            Enjoy thrilling matches and support your favourite teams.
+        </p>
+
+        <h3>Popular IPL Teams</h3>
+
+        <ul>
+            <li>Chennai Super Kings (CSK)</li>
+            <li>Royal Challengers Bengaluru (RCB)</li>
+            <li>Mumbai Indians (MI)</li>
+            <li>Kolkata Knight Riders (KKR)</li>
+            <li>Sunrisers Hyderabad (SRH)</li>
+            <li>Rajasthan Royals (RR)</li>
+            <li>Delhi Capitals (DC)</li>
+            <li>Punjab Kings (PBKS)</li>
+        </ul>
+
+        <h3>Major Match Venues</h3>
+
+        <ul>
+            <li>M. Chinnaswamy Stadium, Bengaluru</li>
+            <li>Wankhede Stadium, Mumbai</li>
+            <li>MA Chidambaram Stadium, Chennai</li>
+            <li>Eden Gardens, Kolkata</li>
+            <li>Arun Jaitley Stadium, Delhi</li>
+        </ul>
+
+    </section>
+
+
+    <!-- Match Schedule Section -->
+    <section id="matches">
+
+        <h2>IPL 2026 Match Schedule</h2>
+
+        <!-- Team Filter -->
+        <label for="teamFilter">Filter by Team:</label>
+
+        <select id="teamFilter" name="teamFilter">
+
+            <option value="all">All Teams</option>
+            <option value="CSK">CSK</option>
+            <option value="RCB">RCB</option>
+            <option value="MI">MI</option>
+            <option value="KKR">KKR</option>
+            <option value="SRH">SRH</option>
+
+        </select>
+
+
+        <!-- Match Schedule Table -->
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Match Number</th>
+                    <th>Teams</th>
+                    <th>Date & Time</th>
+                    <th>Venue</th>
+                    <th>General</th>
+                    <th>Premium</th>
+                    <th>VIP</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>1</td>
+                    <td>RCB vs CSK</td>
+                    <td>15 April 2026, 7:30 PM</td>
+                    <td>Bengaluru</td>
+                    <td>₹800</td>
+                    <td>₹1500</td>
+                    <td>₹3000</td>
+                    <td><a href="booking.html">Book</a></td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>MI vs KKR</td>
+                    <td>18 April 2026, 7:30 PM</td>
+                    <td>Mumbai</td>
+                    <td>₹900</td>
+                    <td>₹1800</td>
+                    <td>₹3500</td>
+                    <td><a href="booking.html">Book</a></td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>CSK vs MI</td>
+                    <td>20 April 2026, 7:30 PM</td>
+                    <td>Chennai</td>
+                    <td>₹800</td>
+                    <td>₹1600</td>
+                    <td>₹3200</td>
+                    <td><a href="booking.html">Book</a></td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td>RCB vs KKR</td>
+                    <td>22 April 2026, 7:30 PM</td>
+                    <td>Bengaluru</td>
+                    <td>₹850</td>
+                    <td>₹1700</td>
+                    <td>₹3200</td>
+                    <td><a href="booking.html">Book</a></td>
+                </tr>
+
+                <tr>
+                    <td>5</td>
+                    <td>SRH vs CSK</td>
+                    <td>25 April 2026, 7:30 PM</td>
+                    <td>Hyderabad</td>
+                    <td>₹900</td>
+                    <td>₹1700</td>
+                    <td>₹3500</td>
+                    <td><a href="booking.html">Book</a></td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+
+    <!-- Booking Information Section -->
+    <section id="booking">
+
+        <h2>Book Your IPL Tickets</h2>
+
+        <p>
+            Ready to enjoy the IPL excitement?
+            Click below to book your tickets.
+        </p>
+
+        <a href="booking.html">
+            <button type="button">Go to Booking Form</button>
+        </a>
+
+        <!-- Booking Summary Card -->
+        <div id="bookingSummary">
+
+            <h3>Booking Summary</h3>
+
+            <p>Selected Match: RCB vs CSK</p>
+
+            <p>Stand Category: General</p>
+
+            <p>Ticket Price: ₹800</p>
+
+            <p>Quantity: 1</p>
+
+            <hr>
+
+            <h3>Total Amount: ₹800</h3>
+
+        </div>
+
+    </section>
+
+
+    <!-- My Ticket Bookings Section -->
+    <section id="mybookings">
+
+        <h2>My Ticket Bookings</h2>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Booking ID</th>
+                    <th>Match</th>
+                    <th>Category</th>
+                    <th>Tickets</th>
+                    <th>Total Amount</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <!-- Future booking records -->
+            </tbody>
+
+        </table>
+
+        <p>No bookings available yet.</p>
+
+    </section>
+
+
+    <!-- Stadium Guidelines Section -->
+    <section id="guidelines">
+
+        <h2>Stadium Guidelines</h2>
+
+        <div class="guideline-card">
+
+            <h3>Ticket Verification</h3>
+
+            <p>
+                Carry your valid ticket for stadium entry.
+                Tickets will be checked at the entrance.
+            </p>
+
+        </div>
+
+
+        <div class="guideline-card">
+
+            <h3>ID Proof Requirement</h3>
+
+            <p>
+                Bring a valid government-issued identity
+                proof for ticket verification.
+            </p>
+
+        </div>
+
+
+        <div class="guideline-card">
+
+            <h3>Prohibited Items</h3>
+
+            <p>
+                Outside food, sharp objects, weapons and
+                other prohibited items are not allowed.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            &copy; 2026 IPL Ticket Booking.
+            All Rights Reserved.
+        </p>
+
+        <p>Designed for IPL Cricket Fans</p>
+
+    </footer>
+
+</body>
+
+</html>
